@@ -3,7 +3,9 @@ import React from "react";
 export const ProductCard = (props) => {
   const { title, img, offer } = props;
   return (
+       /*empty frangment */
     <>
+ 
       <div id="prodcut-card">
         <div>
           <h1 className="product-title">{title}</h1>
